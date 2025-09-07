@@ -207,17 +207,7 @@ pub fn try_east_asian_width_type(code_point: u32) -> Result<&'static str, EastAs
 /// # Panics
 /// Panics if the code point is outside the valid Unicode range
 pub fn east_asian_width<T: EastAsianWidthInput>(input: T) -> DisplayWidth {
-    let code_point = input.code_point();
-    validate_code_point(code_point).expect("Invalid Unicode code point");
-
-    if is_full_width(code_point)
-        || is_wide(code_point)
-        || (input.ambiguous_as_wide() && is_ambiguous(code_point))
-    {
-        DisplayWidth::Wide
-    } else {
-        DisplayWidth::Narrow
-    }
+    try_east_asian_width(input).expect("Invalid Unicode code point")
 }
 
 /// Fallible version of `east_asian_width`
