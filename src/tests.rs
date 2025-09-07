@@ -1,4 +1,4 @@
-use crate::{east_asian_width, east_asian_width_type, DisplayWidth};
+use crate::{DisplayWidth, east_asian_width, east_asian_width_type};
 
 #[test]
 fn test_wide_character() {

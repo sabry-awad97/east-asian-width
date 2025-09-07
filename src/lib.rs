@@ -76,7 +76,7 @@ pub mod lookup;
 use lookup::get_category;
 
 // Re-export error types and validation
-pub use error::{validate_code_point, EastAsianWidthError};
+pub use error::{EastAsianWidthError, validate_code_point};
 
 // Re-export lookup functions for compatibility
 pub use lookup::{is_ambiguous, is_full_width, is_wide};

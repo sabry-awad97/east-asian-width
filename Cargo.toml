@@ -1,17 +1,17 @@
 [package]
 name = "east-asian-width"
 version = "0.1.0"
-edition = "2021"
-authors = ["Your Name <your.email@example.com>"]
+edition = "2024"
+authors = ["Sabry Awad <dr.sabry1997@gmail.com>"]
 description = "Determine the display width of Unicode characters in East Asian contexts"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/yourusername/east-asian-width"
-homepage = "https://github.com/yourusername/east-asian-width"
+repository = "https://github.com/sabry-awad97/east-asian-width"
+homepage = "https://github.com/sabry-awad97/east-asian-width"
 documentation = "https://docs.rs/east-asian-width"
 readme = "README.md"
 keywords = ["unicode", "east-asian", "width", "cjk", "terminal"]
 categories = ["text-processing", "internationalization"]
-exclude = ["scripts/", "data/", ".gitignore"]
+exclude = ["data/", ".gitignore"]
 
 [dependencies]
 
@@ -19,6 +19,14 @@ exclude = ["scripts/", "data/", ".gitignore"]
 name = "generate"
 path = "src/bin/build.rs"
 required-features = ["build-deps"]
+
+[[example]]
+name = "terminal_width"
+path = "examples/terminal_width.rs"
+
+[[example]]
+name = "text_alignment"
+path = "examples/text_alignment.rs"
 
 [features]
 default = []
